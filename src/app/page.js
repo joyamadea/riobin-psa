@@ -1,5 +1,14 @@
 import Image from "next/image";
-// import { responseRio } from "constants/constant";
+import logo from "./images/riobin logo.png";
+// import '' from 'images'
+// import { response } from "constants/constant";
 export default function Home() {
-  <div>Let's just say this page doesn't exist wkwk</div>;
+  return (
+    <div className="flex h-screen">
+      <div className="m-auto">
+        {/* <h3 className="center">Let's just say this page exists</h3> */}
+        <Image src={logo} width={400} height={300} alt="logo" />
+      </div>
+    </div>
+  );
 }
