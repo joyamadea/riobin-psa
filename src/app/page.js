@@ -1,69 +1,207 @@
 import Image from "next/image";
 
 export default function Home() {
+  const itemInfo = [
+    {
+      label: "Cert Number",
+      image: false,
+      value: "261998150",
+    },
+    {
+      label: "Item Grade",
+      image: false,
+      value: "GEM MT 10",
+    },
+    {
+      label: "Label Type",
+      image: true,
+      value: "w/ Fugitive Ink Technology",
+    },
+    {
+      label: "Reverse Cert/Barcode",
+      image: false,
+      value: "YES",
+    },
+    {
+      label: "Year",
+      image: false,
+      value: "2026",
+    },
+    {
+      label: "Brand/Title",
+      image: false,
+      value: "RIOBIN SERIES",
+    },
+    {
+      label: "Subject",
+      image: false,
+      value: "RIVERIO",
+    },
+    {
+      label: "Card Number",
+      image: false,
+      value: "203",
+    },
+    {
+      label: "Category",
+      image: false,
+      value: "TCG CARDS",
+    },
+    {
+      label: "Variety/Pedigree",
+      image: false,
+      value: "SPECIAL ART RARE",
+    },
+  ];
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.js
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-w-wrapper max-w-wrapper mx-auto mb-12 flex w-full flex-col gap-y-10 p-8 md:w-[720px] md:max-w-none md:min-w-0 md:p-8">
+      <p className="text-caption2 text-tertiary text-center text-pretty">
+        According to the ILY database, the requested certification number is
+        defined as the following:
+      </p>
+      <div className="flex w-full justify-center">
+        <div className="flex h-15 w-[343px] items-center justify-center border-8 border-brand-flip-red">
+          <p className="text-subtitle1">#261998150</p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </div>
+      <h1 className="text-display6 w-full text-center uppercase">
+        2026 RIOBIN SERIES #203 RIVERIO SPECIAL ART RARE
+      </h1>
+
+      <div className="flex w-full justify-center gap-6 align-middle">
+        {/* <button class="relative w-1/2" tabindex="0"> */}
+        <div className="relative w-1/2">
+          <img
+            itemProp="contentUrl"
+            alt="Cert image 1"
+            width="380"
+            height="650"
+            decoding="async"
+            data-nimg="1"
+            className="animate-fadeIn w-full"
+            src="https://d1htnxwo4o0jhw.cloudfront.net/cert/130555299/small/xjwxnh8H20SfrbavaWClCg_c89c8.jpg"
+            style={{ color: `transparent` }}
+          />
         </div>
-      </main>
+
+        {/* <meta itemprop="width" content="380"><meta itemprop="height" content="650"></button> */}
+        {/* <button class="relative w-1/2" tabindex="0"> */}
+        <div className="relative w-1/2">
+          <img
+            itemProp="contentUrl"
+            alt="Cert image 2"
+            width="380"
+            height="651"
+            decoding="async"
+            data-nimg="1"
+            className="animate-fadeIn w-full"
+            src="https://d1htnxwo4o0jhw.cloudfront.net/cert/130555299/small/S0zAOS2W_kOcLmozQqm2DA_bac05.jpg"
+            style={{ color: `transparent` }}
+          />
+        </div>
+
+        {/* <meta itemprop="width" content="380"><meta itemprop="height" content="651"></button> */}
+      </div>
+
+      <div className="flex flex-col md:flex-row md:space-x-3 w-full justify-center">
+        <div className="mb-12 flex flex-col my-3 w-full">
+          <div className="grid grid-cols-2 gap-2">
+            <div
+              role="group"
+              aria-labelledby="_S_1_"
+              className="bg-secondary flex flex-col items-center justify-center rounded-xl p-4"
+            >
+              <p
+                id="_S_1_"
+                className="text-caption2 text-tertiary whitespace-nowrap uppercase"
+              >
+                Item Grade
+              </p>
+              <p className="text-body1 text-primary mt-1 text-center font-semibold uppercase">
+                GEM MT 10
+              </p>
+            </div>
+
+            <div
+              role="group"
+              aria-labelledby="_S_1_"
+              className="bg-secondary flex flex-col items-center justify-center rounded-xl p-4"
+            >
+              <p
+                id="_S_1_"
+                className="text-caption2 text-tertiary whitespace-nowrap uppercase"
+              >
+                PSA Estimate
+              </p>
+              <p className="text-body1 text-primary mt-1 text-center font-semibold uppercase">
+                $1000
+              </p>
+            </div>
+
+            <div
+              role="group"
+              aria-labelledby="_S_1_"
+              className="bg-secondary flex flex-col items-center justify-center rounded-xl p-4"
+            >
+              <p
+                id="_S_1_"
+                className="text-caption2 text-tertiary whitespace-nowrap uppercase"
+              >
+                PSA POPULATION
+              </p>
+              <p className="text-body1 text-primary mt-1 text-center font-semibold uppercase">
+                1
+              </p>
+            </div>
+
+            <div
+              role="group"
+              aria-labelledby="_S_1_"
+              className="bg-secondary flex flex-col items-center justify-center rounded-xl p-4"
+            >
+              <p
+                id="_S_1_"
+                className="text-caption2 text-tertiary whitespace-nowrap uppercase"
+              >
+                PSA POP HIGHER
+              </p>
+              <p className="text-body1 text-primary mt-1 text-center font-semibold uppercase">
+                0
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2 className="text-subtitle2 mb-3">Item Information</h2>
+        <dl className="text-body1">
+          {itemInfo.map((item, i) => (
+            <div className="flex w-full py-3" key={item.label}>
+              <dt className="text-body1 text-tertiary w-1/2">{item.label}</dt>
+              <dd className="text-body1 w-1/2 flex-row font-semibold text-balance uppercase">
+                {item.image && (
+                  <div className="relative mr-2">
+                    <img
+                      itemProp="contentUrl"
+                      alt=""
+                      loading="lazy"
+                      width="36"
+                      height="20"
+                      decoding="async"
+                      data-nimg="1"
+                      className="animate-fadeIn"
+                      src="https://i.psacard.com/psacard/images/cert/table-image-ink.png?fm=webp&amp;q=80"
+                      // style="color: transparent;"
+                    />
+                  </div>
+                )}
+                {item.value}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </div>
     </div>
   );
 }
