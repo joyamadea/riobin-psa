@@ -30,7 +30,7 @@ export default function RootLayout({ children }) {
           <div className="flex-none">
             <ul className="menu menu-horizontal px-1">
               <li>
-                <a href="/cert/261998150">Certification</a>
+                <a href="/cert">Certification</a>
               </li>
               <li>
                 <a href="/card-list">Card List</a>

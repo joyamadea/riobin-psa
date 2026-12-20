@@ -68,3 +68,7 @@ body {
   line-height: var(--tw-leading, var(--text-display6--line-height, 2rem));
   font-weight: var(--tw-font-weight, var(--text-display6--font-weight, 500));
 }
+
+/* a:hover {
+  box-shadow: #171717;
+} */

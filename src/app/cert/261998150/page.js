@@ -133,7 +133,7 @@ export default function Riverio1() {
               >
                 Item Grade
               </p>
-              <p className="text-body1 text-primary mt-1 text-center font-semibold uppercase">
+              <p className="text-body1 mt-1 text-center font-semibold uppercase">
                 {response.itemGrade}
               </p>
             </div>
@@ -149,7 +149,7 @@ export default function Riverio1() {
               >
                 PSA Estimate
               </p>
-              <p className="text-body1 text-primary mt-1 text-center font-semibold uppercase">
+              <p className="text-body1  mt-1 text-center font-semibold uppercase">
                 {response.psaEstimate}
               </p>
             </div>
@@ -165,7 +165,7 @@ export default function Riverio1() {
               >
                 PSA Population
               </p>
-              <p className="text-body1 text-primary mt-1 text-center font-semibold uppercase">
+              <p className="text-body1 mt-1 text-center font-semibold uppercase">
                 {response.psaPopulation}
               </p>
             </div>
@@ -181,7 +181,7 @@ export default function Riverio1() {
               >
                 PSA POP HIGHER
               </p>
-              <p className="text-body1 text-primary mt-1 text-center font-semibold uppercase">
+              <p className="text-body1 mt-1 text-center font-semibold uppercase">
                 {response.psaPopHigher}
               </p>
             </div>
