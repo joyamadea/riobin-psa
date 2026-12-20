@@ -13,8 +13,8 @@ const dmSans = DM_Sans({
 });
 
 export const metadata = {
-  title: "RioBin PSA",
-  description: "Registry and Cardlist for Riobin",
+  title: "RioBin Cards",
+  description: "Registry and Cardlist for RioBin",
 };
 
 // const dmSans({})
@@ -22,7 +22,24 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={dmSans.className}>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <div className="navbar shadow-sm">
+          <div className="flex-1">
+            <a className="btn btn-ghost text-xl text-base-100">RioBin Cards</a>
+          </div>
+          <div className="flex-none">
+            <ul className="menu menu-horizontal px-1">
+              <li>
+                <a href="/cert/261998150">Certification</a>
+              </li>
+              <li>
+                <a href="/card-list">Card List</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        {children}
+      </body>
     </html>
   );
 }
