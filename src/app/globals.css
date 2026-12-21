@@ -69,9 +69,14 @@ body {
 .text-display6 {
   font-size: var(--text-display6, 1.5rem);
   line-height: var(--tw-leading, var(--text-display6--line-height, 2rem));
-  font-weight: var(--tw-font-weight, var(--text-display6--font-weight, 500));
+  font-weight: var(--tw-font-weight, var(--text-display6--font-weight, bold));
 }
 
+.text-title {
+  font-size: var(--text-title, 3rem);
+  line-height: var(--tw-leading, var(--text-display6--line-height, 3rem));
+  font-weight: var(--tw-font-weight, var(--text-title--font-weight, bold));
+}
 /* a:hover {
   box-shadow: #171717;
 } */
