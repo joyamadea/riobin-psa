@@ -14,14 +14,12 @@ export default function CertMain() {
 
   return (
     <div className="min-w-wrapper max-w-wrapper mx-auto mb-12 flex w-full flex-col gap-y-10 p-8 md:w-[720px] md:max-w-none md:min-w-0 md:p-8">
-      <p className=" text-tertiary text-center text-pretty">
-        Select certification number
-      </p>
+      <p className=" text-title text-center text-pretty">Certification</p>
 
-      <div className="text-center">
+      <div className="text-center grid grid-cols-3 gap-4">
         <select
           defaultValue="Select certification number"
-          className="select"
+          className="select col-span-3 md:col-span-2 w-full"
           onChange={(e) => {
             setCert(e.target.value);
           }}
@@ -32,7 +30,7 @@ export default function CertMain() {
           <option value="261998151">261998151</option>
         </select>
 
-        <button className="ml-3 btn " onClick={goToCert}>
+        <button className="btn col-span-3 md:col-span-1" onClick={goToCert}>
           Go!
         </button>
       </div>
