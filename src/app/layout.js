@@ -25,7 +25,9 @@ export default function RootLayout({ children }) {
       <body className="min-h-full flex flex-col">
         <div className="navbar shadow-sm">
           <div className="flex-1">
-            <a className="btn btn-ghost text-xl text-base-100">RioBin Cards</a>
+            <a className="btn btn-ghost text-xl text-base-100" href="/">
+              RioBin Cards
+            </a>
           </div>
           <div className="flex-none">
             <ul className="menu menu-horizontal px-1">
