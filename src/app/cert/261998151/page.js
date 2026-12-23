@@ -59,9 +59,8 @@ export default function Riverio1() {
     certNo: "#261998151",
     nameDisplay: "2026 RIOBIN SERIES VOL. 1 #203 RIVERIO SPECIAL ART RARE",
     imageSource: {
-      front:
-        "https://d1htnxwo4o0jhw.cloudfront.net/cert/130555299/small/xjwxnh8H20SfrbavaWClCg_c89c8.jpg",
-      back: "https://d1htnxwo4o0jhw.cloudfront.net/cert/130555299/small/S0zAOS2W_kOcLmozQqm2DA_bac05.jpg",
+      front: "/images/scan/261998151/riverio-front.png",
+      back: "/images/scan/261998151/riverio-back.png",
     },
     itemGrade: "GEM MT 10",
     psaEstimate: "$1000",
